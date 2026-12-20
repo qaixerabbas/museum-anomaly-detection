@@ -1,2 +1,2 @@
 # museum-anomaly-detection
-Code and data for our paper entitled "Benchamrk and Dataset for Adversarial Attacks on Museums Surveillance Models"
+Code and data for our paper entitled "Multimodal Video Anomaly Detection in Museum Surveillance: A Benchmark Dataset and Cross-Modal Fusion Framework"
